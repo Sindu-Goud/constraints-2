@@ -1,0 +1,29 @@
+                         Assignment
+Module:SQL
+Topic: Constrains
+Date:05-05-2026
+
+Task:
+Create a customer table with fields like id, name, 
+ create table customer (c_id int primary key, c_name varchar(50) not null );
+Query OK, 0 rows affected (0.0328 sec)
+ MySQL  localhost:33060+ ssl  94r  SQL > desc customer;
++--------+-------------+------+-----+---------+-------+
+| Field  | Type        | Null | Key | Default | Extra |
++--------+-------------+------+-----+---------+-------+
+| c_id   | int         | NO   | PRI | NULL    |       |
+| c_name | varchar(50) | NO   |     | NULL    |       |
++--------+-------------+------+-----+---------+-------+
+
+Create a another table  order with fields o_id, c_id, item_name item with constrains
+
+ create table orders(o_id int primary key, item_name varchar(50) not null, c_id int);
+Query OK, 0 rows affected (0.0337 sec)
+ MySQL  localhost:33060+ ssl  94r  SQL > desc orders;
++-----------+-------------+------+-----+---------+-------+
+| Field     | Type        | Null | Key | Default | Extra |
++-----------+-------------+------+-----+---------+-------+
+| o_id      | int         | NO   | PRI | NULL    |       |
+| item_name | varchar(50) | NO   |     | NULL    |       |
+| c_id      | int         | YES  |     | NULL    |       |
++-----------+-------------+------+-----+---------+-------+
